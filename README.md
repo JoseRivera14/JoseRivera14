@@ -1,16 +1,25 @@
-## Hi there 👋
+<h1 align="center">Hola 👋😁, Soy 
+José Rivera</h1>
+<h2 align="center"> Estudiante Activo en 5to año de la Universidad Nacional de Ingenieria</h2>
 
-<!--
-**JoseRivera14/JoseRivera14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+- 🔭 Actualmente curso el 5to año de la carrera Ingenieria de Sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Tengo Conocimientos en Html, Css y Javascript.
+
+- 🤝 Manejo de Excel Avanzado y estoy aprendiendo Power BI.
+
+- 📫 Correo Personal jriveraguevara1403@gmail.com
+
+
+<h3 align="center" > <a href="https://www.canva.com/design/DAGfWcTVo-Y/KMWbOf_tn01UtL-WTtJPsA/edit?utm_content=DAGfWcTVo-Y&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="blank">📄CV📄</a>
+<br/>  </h3>
+
+<p align="center">
+
+ 
+
+</p>
+
+
+Actualizado al: 05/11/2025 -  5 de Noviembre del 2025
